@@ -6,3 +6,4 @@
 * [Processos](https://github.com/lumunizf/UI-UX-Design/wiki/Processos)
 * [Ferramentas](https://github.com/lumunizf/UI-UX-Design/wiki/Ferramentas)
 * [Livros](https://github.com/lumunizf/UI-UX-Design/wiki/Livros)
+* [Artigo no Medium](https://medium.com/@lumunizf)
