@@ -3,3 +3,5 @@
 * [Jornada do usuário](https://github.com/lumunizf/UI-UX-Design/wiki/Jornada-do-usu%C3%A1rio)
 * [Repositório](https://github.com/lumunizf/UI-UX-Design)
 * [Glossário](https://github.com/lumunizf/UI-UX-Design/wiki/Gloss%C3%A1rio)
+* [Processos](https://github.com/lumunizf/UI-UX-Design/wiki/Processos)
+* [Ferramentas](https://github.com/lumunizf/UI-UX-Design/wiki/Ferramentas)
