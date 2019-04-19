@@ -1,7 +1,7 @@
 
 :star: Processo de criação de um app
 
-### Objetivos
+### Tarefas
 
 - [x] Criar a lista de tarefas
 - [ ] Exercícios de UI/UX & Design Thinking
@@ -20,4 +20,5 @@
 - [ ] Lean UX: Design colaborativo
 - [ ] ...
 - [ ] Criação do Portfólio digital
-- [ ] Publicação de todo o processo de UI/UX Design em forma de artigo no Medium
+- [ ] Publicação do case de UX descrevendo o processo de criação do APP.
+
