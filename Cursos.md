@@ -2,10 +2,10 @@
 
 **Cursos na Udemy**
 
- - [] "Adobe XD" 
- - [] "Design Thinking"
+ - "Adobe XD" 
+ - "Design Thinking"
 
 **Cursos na Alura**
 
  - [X] "O que é Usabilidade"
- - []
+ - ...
