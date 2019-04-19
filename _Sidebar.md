@@ -1,5 +1,6 @@
 **Documentação**
 * [Glossário](https://github.com/lumunizf/UI-UX-Design/wiki/Gloss%C3%A1rio)
+  - [Glossário](https://github.com/lumunizf/UI-UX-Design/wiki/Gloss%C3%A1rio)
 
 **Artigos**
 * [Artigo no Medium](https://medium.com/@lumunizf)
