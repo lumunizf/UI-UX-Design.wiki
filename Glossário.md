@@ -1,0 +1,1 @@
+Glossário de termos específicos da área de UX/UI Design.
