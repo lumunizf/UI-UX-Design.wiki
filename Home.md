@@ -1,7 +1,7 @@
 
-:star: Processo de criação de um app
+:star: Processo de criação de um app com Design Thinking
 
-### Tarefas
+### Atividades
 
 - [x] Criar a lista de tarefas
 - [ ] Exercícios de UI/UX & Design Thinking
