@@ -1,5 +1,5 @@
 
-:star: Processo de criação de um app com Design Thinking
+**Processo de criação de um app com Design Thinking**
 
 ### Atividades
 
